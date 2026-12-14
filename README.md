@@ -2,7 +2,7 @@
 
 I'm a lawyer licensed to practise in Brazil, with an earlier career in software development.
 
-**Certifications:** CIPP/C · CIPP/E · CIPM · CDPO/BR · ISC2 CC
+**Certifications:** CIPT · CIPP/C · CIPP/E · CIPM · CDPO/BR · ISC2 CC
 
 My focus is on how privacy engineering and AI governance shape the design and use of technology: protecting personal data, assessing AI risks and limitations, defining responsibilities, and ensuring meaningful human oversight.
 
